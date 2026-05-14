@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shilpa-Kala Showcase</string>
+    <string name="tagline">Ancient Art · Modern World</string>
+    <string name="portfolio">Artist Portfolio</string>
+    <string name="timeline">Work in Progress</string>
+    <string name="heritage">Heritage Stories</string>
+    <string name="enquire">Order Enquiry</string>
+    <string name="artist_profile">Master Artist</string>
+    <string name="explore_all">Explore Gallery</string>
+    <string name="enquire_whatsapp">Enquire via WhatsApp</string>
+    <string name="send_whatsapp">Send via WhatsApp</string>
+</resources>

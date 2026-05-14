@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand palette — deep sandstone & gold -->
+    <color name="primary">#2C1810</color>
+    <color name="primary_dark">#1A0E0A</color>
+    <color name="primary_light">#5C3D2E</color>
+    <color name="accent">#C9973A</color>
+    <color name="accent_light">#E8C47A</color>
+
+    <!-- Surface colors -->
+    <color name="background">#FDF6EE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5EBE0</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#1A0E0A</color>
+    <color name="text_secondary">#5C4033</color>
+    <color name="text_hint">#9E8070</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status colors -->
+    <color name="available">#2E7D32</color>
+    <color name="sold">#C62828</color>
+
+    <!-- Timeline connector -->
+    <color name="timeline_line">#C9973A</color>
+
+    <!-- White / Black -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider">#E0D5CA</color>
+</resources>
